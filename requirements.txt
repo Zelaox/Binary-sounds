@@ -1,0 +1,5 @@
+PyQt5>=5.15.0
+numpy>=1.20.0
+# pygame>=2.0.0
+sounddevice>=0.4.6  # Optional: Install separately with Python 3.11 if needed
+# To install pygame (use Python 3.11): py -3.11 -m pip install pygame
